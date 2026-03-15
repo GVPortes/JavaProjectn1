@@ -5,6 +5,7 @@ public class Produto {
     private String nome;
     private double preco;
     private int estoque;
+    private Categoria categoria;
 
 //Criando o construtor da classe Produto
     public Produto(String nome, double preco, int estoque) {
