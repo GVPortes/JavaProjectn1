@@ -19,6 +19,7 @@ public class Produto {
         System.out.println("Produto: " + nome);
         System.out.println("Preço: R$ " + preco);
         System.out.println("Estoque: " + estoque);
+        System.out.println("Categoria: " + categoria.getNomeCategoria());
     }
 
     public String getNome() {
@@ -40,4 +41,7 @@ public class Produto {
         this.estoque = estoque;
     }
 
+    public void setCategoria(Categoria categoria) {
+        this.categoria = categoria;
+    }
 }

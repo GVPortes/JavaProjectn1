@@ -7,7 +7,12 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DemoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DemoApplication.class, args);
-	}
+        Categoria c = new Categoria("Eletrônicos", "Produtos relacionados a tecnologia e eletrônicos");
+        Produto p = new Produto("Smartphone", 1500.00, 10);
 
+        p.setCategoria(c);
+
+        p.exibirProduto();
+
+    }
 }
