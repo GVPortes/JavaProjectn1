@@ -20,6 +20,7 @@ public class Produto {
         System.out.println("Preço: R$ " + preco);
         System.out.println("Estoque: " + estoque);
         System.out.println("Categoria: " + categoria.getNomeCategoria());
+        System.out.println("Descrição da Categoria: " + categoria.getDescricao());
     }
 
     public String getNome() {
