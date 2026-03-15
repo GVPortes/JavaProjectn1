@@ -17,10 +17,15 @@ public class Produto {
 // Criando o metodo exibirProduto() para exibir as informações do produto
     public void exibirProduto(){
         System.out.println("Produto: " + nome);
+
+        //Tratando Edge Case (Tomara que o Daves veja essa braba que eu fiz kkkkkkk)
+        if(categoria != null) {
+            System.out.println("Categoria: " + categoria.getNomeCategoria());
+            System.out.println("Descrição da Categoria: " + categoria.getDescricao());
+        }
         System.out.println("Preço: R$ " + preco);
         System.out.println("Estoque: " + estoque);
-        System.out.println("Categoria: " + categoria.getNomeCategoria());
-        System.out.println("Descrição da Categoria: " + categoria.getDescricao());
+
     }
 
     public String getNome() {
