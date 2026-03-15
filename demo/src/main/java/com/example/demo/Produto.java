@@ -13,11 +13,30 @@ public class Produto {
         this.estoque = estoque;
     }
 
-// Criando o metodo exibirProduto()
+// Criando o metodo exibirProduto() para exibir as informações do produto
     public void exibirProduto(){
         System.out.println("Produto: " + nome);
         System.out.println("Preço: R$ " + preco);
         System.out.println("Estoque: " + estoque);
+    }
+
+    public String getNome() {
+        return nome;
+    }
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+    public double getPreco() {
+        return preco;
+    }
+    public void setPreco(double preco) {
+        this.preco = preco;
+    }
+    public int getEstoque() {
+        return estoque;
+    }
+    public void setEstoque(int estoque) {
+        this.estoque = estoque;
     }
 
 }
