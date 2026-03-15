@@ -1,9 +1,16 @@
 package com.example.demo;
 
+import lombok.Getter;
+import lombok.Setter;
+
 //Instanciando a classe Produto
+@Setter
 public class Produto {
+    @Getter
     private String nome;
+    @Getter
     private double preco;
+    @Getter
     private int estoque;
     private Categoria categoria;
 
@@ -28,26 +35,4 @@ public class Produto {
 
     }
 
-    public String getNome() {
-        return nome;
-    }
-    public void setNome(String nome) {
-        this.nome = nome;
-    }
-    public double getPreco() {
-        return preco;
-    }
-    public void setPreco(double preco) {
-        this.preco = preco;
-    }
-    public int getEstoque() {
-        return estoque;
-    }
-    public void setEstoque(int estoque) {
-        this.estoque = estoque;
-    }
-
-    public void setCategoria(Categoria categoria) {
-        this.categoria = categoria;
-    }
 }
