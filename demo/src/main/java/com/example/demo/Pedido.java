@@ -24,6 +24,11 @@ public class Pedido {
         for (Produto p : produtos) {
             total += p.getPreco();
         }
+        System.out.println("Pedido Número: " + numeroPedido);
+        System.out.println("Itens do Pedido:");
+        for (Produto p : produtos) {
+            System.out.println("- " + p.getNome() + ": R$ " + p.getPreco());
+        }
         System.out.println("Total do Pedido: R$ " + total);
     }
 }

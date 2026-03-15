@@ -35,8 +35,15 @@ public class DemoApplication {
 
             System.out.println("-------------------");
         }
+        Pedido pedido = new Pedido(3, "2024-06-01");
+        pedido.adicionarProduto(p3);
+        pedido.adicionarProduto(new Produto ("Mouse", 100.00, 20));
+        pedido.calcularTotal();
+
 
     }
+
+
 }
 
 
